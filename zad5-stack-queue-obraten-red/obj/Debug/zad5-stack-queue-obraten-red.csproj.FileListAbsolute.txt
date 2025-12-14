@@ -1,0 +1,8 @@
+C:\Users\Admin\Desktop\10a programirane\Stack-Queue-domashna-8.12\zad5-stack-queue-obraten-red\bin\Debug\zad5-stack-queue-obraten-red.exe.config
+C:\Users\Admin\Desktop\10a programirane\Stack-Queue-domashna-8.12\zad5-stack-queue-obraten-red\bin\Debug\zad5-stack-queue-obraten-red.exe
+C:\Users\Admin\Desktop\10a programirane\Stack-Queue-domashna-8.12\zad5-stack-queue-obraten-red\bin\Debug\zad5-stack-queue-obraten-red.pdb
+C:\Users\Admin\Desktop\10a programirane\Stack-Queue-domashna-8.12\zad5-stack-queue-obraten-red\obj\Debug\zad5-stack-queue-obraten-red.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\10a programirane\Stack-Queue-domashna-8.12\zad5-stack-queue-obraten-red\obj\Debug\zad5-stack-queue-obraten-red.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\10a programirane\Stack-Queue-domashna-8.12\zad5-stack-queue-obraten-red\obj\Debug\zad5-stack-queue-obraten-red.exe
+C:\Users\Admin\Desktop\10a programirane\Stack-Queue-domashna-8.12\zad5-stack-queue-obraten-red\obj\Debug\zad5-stack-queue-obraten-red.pdb
+C:\Users\Admin\Desktop\10a programirane\Stack-Queue-domashna-8.12\zad5-stack-queue-obraten-red\obj\Debug\zad5-stack-queue-obraten-red.exe.config

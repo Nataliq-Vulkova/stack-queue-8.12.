@@ -1,0 +1,8 @@
+C:\Users\Admin\Desktop\10a programirane\Stack-Queue-domashna-8.12\zad3-stack-skobi\obj\Debug\zad3-stack-skobi.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\10a programirane\Stack-Queue-domashna-8.12\zad3-stack-skobi\obj\Debug\zad3-stack-skobi.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\10a programirane\Stack-Queue-domashna-8.12\zad3-stack-skobi\bin\Debug\zad3-stack-skobi.exe.config
+C:\Users\Admin\Desktop\10a programirane\Stack-Queue-domashna-8.12\zad3-stack-skobi\bin\Debug\zad3-stack-skobi.exe
+C:\Users\Admin\Desktop\10a programirane\Stack-Queue-domashna-8.12\zad3-stack-skobi\bin\Debug\zad3-stack-skobi.pdb
+C:\Users\Admin\Desktop\10a programirane\Stack-Queue-domashna-8.12\zad3-stack-skobi\obj\Debug\zad3-stack-skobi.exe
+C:\Users\Admin\Desktop\10a programirane\Stack-Queue-domashna-8.12\zad3-stack-skobi\obj\Debug\zad3-stack-skobi.pdb
+C:\Users\Admin\Desktop\10a programirane\Stack-Queue-domashna-8.12\zad3-stack-skobi\obj\Debug\zad3-stack-skobi.exe.config

@@ -1,0 +1,8 @@
+C:\Users\Admin\Desktop\10a programirane\Stack-Queue-domashna-8.12\zad2-Queue-celi-chisla\bin\Debug\zad2-Queue-celi-chisla.exe.config
+C:\Users\Admin\Desktop\10a programirane\Stack-Queue-domashna-8.12\zad2-Queue-celi-chisla\bin\Debug\zad2-Queue-celi-chisla.exe
+C:\Users\Admin\Desktop\10a programirane\Stack-Queue-domashna-8.12\zad2-Queue-celi-chisla\bin\Debug\zad2-Queue-celi-chisla.pdb
+C:\Users\Admin\Desktop\10a programirane\Stack-Queue-domashna-8.12\zad2-Queue-celi-chisla\obj\Debug\zad2-Queue-celi-chisla.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\10a programirane\Stack-Queue-domashna-8.12\zad2-Queue-celi-chisla\obj\Debug\zad2-Queue-celi-chisla.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\10a programirane\Stack-Queue-domashna-8.12\zad2-Queue-celi-chisla\obj\Debug\zad2-Queue-celi-chisla.exe
+C:\Users\Admin\Desktop\10a programirane\Stack-Queue-domashna-8.12\zad2-Queue-celi-chisla\obj\Debug\zad2-Queue-celi-chisla.pdb
+C:\Users\Admin\Desktop\10a programirane\Stack-Queue-domashna-8.12\zad2-Queue-celi-chisla\obj\Debug\zad2-Queue-celi-chisla.exe.config
